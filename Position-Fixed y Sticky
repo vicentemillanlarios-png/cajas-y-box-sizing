@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Propiedad Sticky</title>
+<style>
+    body {
+        margin: 0;}
+    #cabecera {
+        background-color: antiquewhite;
+        background-color: rgba(250, 235, 215, 0.5);
+        border-bottom: 10px solid blue;
+        padding: 30px;
+        position: sticky;
+        top: 0px;}
+</style>
+</head>
+<body>
+    <div id="cabecera">
+        <h1>Distribuciones Perez S.L</h1>
+    </div>
+    <a href="index.html">Cajas y box-sizing</a>
+    <h2>Quienes somos</h2>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+        Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Accusantium rerum iusto magni aperiam nemo dicta sit quam, ullam quasi est
+        explicabo, soluta debitis. Nihil autem debitis libero illo pariatur doloremque!
+    </p>
+</body>
+</html>
